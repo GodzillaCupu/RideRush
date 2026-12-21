@@ -1,0 +1,24 @@
+# Roblox place builds & locks
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+/build/
+
+# Rojo / toolchain
+sourcemap.json
+Packages/
+ServerPackages/
+DevPackages/
+
+# Secrets & local
+.env
+.env.*
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
